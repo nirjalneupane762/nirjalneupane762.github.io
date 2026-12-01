@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSDVault - Secure Offline Personal Finance Tracker for Windows</title>
+<meta name="description" content="RSDVault is a modern, secure, offline-first personal finance and expense tracking app. Download RSDVault for Windows and track spending, budgets, and savings without an internet connection.">
+<meta name="keywords" content="expo, offline-first, personal finance, react-native, sqlite, typescript, expense tracker, RSDVault, download RSDVault, Windows finance app">
+<meta name="author" content="RSDVault">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#4f46e5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RSDVault - Secure Offline Personal Finance Tracker">
+<meta property="og:description" content="Track expenses, budgets, and savings with a private offline-first finance app. Download RSDVault for Windows today.">
+<meta property="og:site_name" content="RSDVault">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RSDVault - Secure Offline Personal Finance Tracker">
+<meta name="twitter:description" content="A modern, secure, offline-first personal finance and expense tracking application. Download RSDVault for Windows.">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #1f2937;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { line-height: 1.28; color: #111827; font-weight: 700; }
+  h1 { font-size: 2.15rem; margin: 0 0 18px; letter-spacing: -0.4px; }
+  h2 { font-size: 1.42rem; margin: 0 0 14px; letter-spacing: -0.2px; }
+  h3 { font-size: 1.08rem; margin: 22px 0 8px; }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 16px; padding-left: 24px; }
+  li { margin-bottom: 10px; }
+  a { color: #4f46e5; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { color: #111827; }
+  .btn {
+    display: inline-block;
+    padding: 16px 34px;
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 55%, #db2777 100%);
+    color: #ffffff !important;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border-radius: 12px;
+    text-decoration: none !important;
+    box-shadow: 0 10px 22px rgba(79, 70, 229, 0.28);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(79, 70, 229, 0.36); }
+  code {
+    background: #eef1f8;
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-size: 0.92em;
+    color: #374151;
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; line-height: 1.7; }
+    h1 { font-size: 1.62rem; }
+    h2 { font-size: 1.24rem; }
+    .btn { display: block; text-align: center; padding: 15px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div style="max-width: 880px; margin: 0 auto; padding: 40px 22px 70px;">
+
+  <header style="background: #ffffff; border-radius: 18px; padding: 38px 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h1>🛡️ RSDVault - Take Control of Your Money</h1>
+    <p style="font-size: 1.08rem; color: #374151; margin-bottom: 26px;">
+      RSDVault is a modern, secure, offline-first personal finance and expense tracking application. It helps you record what you spend, understand where your money goes, and plan ahead — all without needing an internet connection and without handing your private financial data to anyone else.
+    </p>
+    <a class="btn" href="https://github.com/nirjalneupane762/RSDVault/releases" style="display: inline-block; padding: 16px 34px; background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 55%, #db2777 100%); color: #ffffff; font-size: 1.05rem; font-weight: 700; border-radius: 12px; text-decoration: none; box-shadow: 0 10px 22px rgba(79, 70, 229, 0.28);">
+      ⬇️ Download RSDVault for Windows
+    </a>
+    <p style="margin: 18px 0 0; font-size: 0.95rem; color: #6b7280;">
+      Visit this link to download the application. Works on Windows computers with no technical setup required.
+    </p>
+  </header>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>📖 What Is RSDVault?</h2>
+    <p>
+      RSDVault is a personal finance companion built for everyday people, not accountants. If you have ever reached the end of the month and wondered where your salary disappeared to, RSDVault is the tool that answers that question in plain language.
+    </p>
+    <p>
+      You add your income and your expenses. RSDVault stores them neatly, adds them up, and shows you clear totals, category breakdowns, and spending patterns. Because the app is <strong>offline-first</strong>, everything you enter is saved directly on your own device. There is no sign-up queue, no "connect your bank" step, and no waiting for a server to respond. Your records stay with you.
+    </p>
+    <p>
+      The application is built with React Native Expo and TypeScript, with SQLite powering the local storage layer. In simple terms: it is a modern app that feels fast and responsive, and it treats your data as something private that belongs to you.
+    </p>
+  </section>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>✨ Key Features</h2>
+    <ul>
+      <li><strong>Track every expense in seconds.</strong> Add a purchase, pick a category, and you are done. No complicated forms.</li>
+      <li><strong>Works completely offline.</strong> Record spending on a plane, in a basement, or anywhere without Wi-Fi. Your data saves instantly to your device.</li>
+      <li><strong>Secure local storage.</strong> Your financial records live in a private database on your own computer rather than in a cloud account.</li>
+      <li><strong>Clear monthly overviews.</strong> See total income, total spending, and what is left over at a glance.</li>
+      <li><strong>Category insights.</strong> Understand which areas — food, transport, bills, shopping — consume the largest share of your budget.</li>
+      <li><strong>Budget-friendly design.</strong> Simple layouts and readable numbers, so you can review your money in under a minute.</li>
+      <li><strong>Built to last.</strong> Developed with Expo, React Native, TypeScript, and SQLite for reliability and long-term maintainability.</li>
+    </ul>
+  </section>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>📥 Download and Install on Windows</h2>
+    <p>
+      Getting RSDVault onto your Windows computer is a short, single-step process. Follow the steps below exactly as written.
+    </p>
+    <ol>
+      <li><strong>Visit this link to download the application:</strong> <a href="https://github.com/nirjalneupane762/RSDVault/releases">https://github.com/nirjalneupane762/RSDVault/releases</a></li>
+      <li><strong>Look at the top of the page.</strong> You will see a list of releases with the newest one listed first. Each entry has a date and a version number.</li>
+      <li><strong>Under the newest release, find the list of downloadable files</strong> (this list is usually titled "Assets"). The file you need is listed there.</li>
+      <li><strong>Click the file name to start downloading.</strong> Your browser may ask whether to save or open the file — choosing <strong>Save</strong> is fine.</li>
+      <li><strong>Wait for the download to finish.</strong> Files are usually saved in your <code>Downloads</code> folder, which you can open from File Explorer on the left-hand side.</li>
+      <li><strong>Open the downloaded file</strong> by double-clicking it in your Downloads folder. Follow the on-screen prompts that appear.</li>
+    </ol>
+    <p style="margin-bottom: 26px;">
+      If Windows shows a blue "Windows protected your PC" message, click <strong>More info</strong> and then <strong>Run anyway</strong>. This message appears for many newly published applications and does not mean something is wrong.
+    </p>
+    <a class="btn" href="https://github.com/nirjalneupane762/RSDVault/releases" style="display: inline-block; padding: 16px 34px; background: linear-gradient(135deg, #0ea5e9 0%, #4f46e5 100%); color: #ffffff; font-size: 1.05rem; font-weight: 700; border-radius: 12px; text-decoration: none; box-shadow: 0 10px 22px rgba(14, 165, 233, 0.3);">
+      📦 Go to the Download Page
+    </a>
+  </section>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>🚀 Your First Five Minutes With RSDVault</h2>
+    <p>
+      You do not need to read a manual. Once the app opens, you will be guided by the screens themselves. Here is a friendly path to follow on your first session.
+    </p>
+    <h3>1. Add your starting balance</h3>
+    <p>
+      Open the app and add the amount of money you currently have available. This gives RSDVault a baseline so that future totals make sense.
+    </p>
+    <h3>2. Record one real expense</h3>
+    <p>
+      Think about something you bought today — a coffee, a bus ticket, groceries. Add it as your first entry and choose the closest category. This single action teaches you the entire workflow, which takes about fifteen seconds.
+    </p>
+    <h3>3. Set up categories that match your life</h3>
+    <p>
+      Rename or adjust categories so they feel natural to you. If you spend a lot on transport, give it a clear name. The more honest your categories, the more useful your reports become.
+    </p>
+    <h3>4. Check the overview screen</h3>
+    <p>
+      After a few entries, open the summary view. You will see how much has come in, how much has gone out, and where the largest chunks went. That is the moment the app starts to feel genuinely useful.
+    </p>
+  </section>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>🔒 Privacy and Security</h2>
+    <p>
+      RSDVault is designed around a simple principle: your financial life is nobody else's business. Because the app is offline-first, your expense records are stored locally on your own computer in a SQLite database, a well-established and dependable storage system used by many professional applications.
+    </p>
+    <p>
+      This means there is no online account to be breached, no sync server holding a copy of your habits, and no advertising network watching what you buy. If you lose internet access, the app does not care — it keeps working exactly as it did before.
+    </p>
+    <p>
+      As with any important file on your computer, keeping a periodic backup of your device or your app data folder is a sensible habit. It takes a minute and protects months of records.
+    </p>
+  </section>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>🧭 Who RSDVault Is For</h2>
+    <ul>
+      <li><strong>Students</strong> living on a tight monthly allowance who need to see where money leaks away.</li>
+      <li><strong>Freelancers</strong> with irregular income who want a clear view of good months and lean months.</li>
+      <li><strong>Families</strong> tracking shared household expenses and monthly bills.</li>
+      <li><strong>Privacy-conscious users</strong> who refuse to upload their spending history to a cloud service.</li>
+      <li><strong>Anyone</strong> who has tried a complicated finance spreadsheet and quietly given up on it.</li>
+    </ul>
+  </section>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>💡 Practical Tips for Smoother Tracking</h2>
+    <ul>
+      <li>Add expenses at the moment they happen. Waiting until the evening almost always leads to forgotten entries.</li>
+      <li>Keep your category list short — six to ten categories is plenty for most people.</li>
+      <li>Review your totals once a week rather than once a month. Small corrections are easier than large ones.</li>
+      <li>Use plain, descriptive labels like "Weekly groceries" so future-you understands the entry instantly.</li>
+      <li>If a purchase does not fit neatly anywhere, put it in a general category instead of skipping it. Missing data is worse than imperfect data.</li>
+    </ul>
+  </section>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>❓ Common Questions</h2>
+    <h3>Do I need an internet connection to use RSDVault?</h3>
+    <p>
+      No. You only need an internet connection once, to visit the download page and download the application. After that, the app runs entirely on your computer.
+    </p>
+    <h3>Do I need to create an account?</h3>
+    <p>
+      No account, email address, or password is required. Everything is stored locally on your own machine.
+    </p>
+    <h3>Where do I get the latest version?</h3>
+    <p>
+      Always use the official releases page: <a href="https://github.com/nirjalneupane762/RSDVault/releases">https://github.com/nirjalneupane762/RSDVault/releases</a>. The newest release is listed at the top, so you never have to guess.
+    </p>
+    <h3>The download did not start. What should I do?</h3>
+    <p>
+      Return to the releases page, refresh the page in your browser, and click the file name again. If your browser blocked the download, look for a small icon in the address bar area that asks whether to allow the file.
+    </p>
+    <h3>Can I keep my records if I move to another computer?</h3>
+    <p>
+      Yes — because your data is stored as a local database file, copying that file to your new computer preserves your records. Keep a copy somewhere safe, such as an external drive.
+    </p>
+  </section>
+
+  <section style="background: #ffffff; border-radius: 18px; padding: 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.08); margin-bottom: 30px;">
+    <h2>🛠️ Technical Background</h2>
+    <p>
+      For the curious, RSDVault is built on a modern, well-supported stack. React Native Expo provides the application framework, TypeScript keeps the code reliable and predictable, and SQLite handles local data storage. The offline-first architecture means the app prioritises your local device as the source of truth, which is both faster and more private than a cloud-dependent design.
+    </p>
+    <p>
+      Topics and technologies used in this project: expo, offline-first, personal finance, react-native, sqlite, typescript.
+    </p>
+  </section>
+
+  <footer style="background: #111827; border-radius: 18px; padding: 30px 32px; box-shadow: 0 8px 26px rgba(17, 24, 39, 0.16); text-align: center;">
+    <p style="color: #f9fafb; font-weight: 700; font-size: 1.05rem; margin: 0 0 8px;">
+      Ready to get started?
+    </p>
+    <p style="color: #9ca3af; font-size: 0.95rem; margin: 0 0 20px;">
+      Visit this link to download the application and begin tracking your money privately today.
+    </p>
+    <a class="btn" href="https://github.com/nirjalneupane762/RSDVault/releases" style="display: inline-block; padding: 16px 34px; background: linear-gradient(135deg, #10b981 0%, #0ea5e9 100%); color: #ffffff; font-size: 1.05rem; font-weight: 700; border-radius: 12px; text-decoration: none; box-shadow: 0 10px 22px rgba(16, 185, 129, 0.3);">
+      ⬇️ Download RSDVault Now
+    </a>
+  </footer>
+
+</div>
+
+</body>
+</html>
